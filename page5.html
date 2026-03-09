@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form id="pathForm" action="page6.html">
+      <label for="pathChoice">Choose your path</label>
+
+      <select id="pathChoice" name="pathChoice" required>
+        <option value="">--Please choose an option--</option>
+        <option value="strength">Path of Strength</option>
+        <option value="wisdom">Path of Wisdom</option>
+        <option value="stealth">Path of Stealth</option>
+      </select>
+
+      <input type="submit" value="Continue" />
+    </form>
+    <script>
+      const select = document.getElementById("pathChoice");
+      const form = document.getElementById("pathForm");
+
+      select.addEventListener("change", function () {
+        if (select.value === "strength") {
+          document.body.style.backgroundColor = "lightcoral";
+        }
+
+        if (select.value === "wisdom") {
+          document.body.style.backgroundColor = "lightblue";
+        }
+
+        if (select.value === "stealth") {
+          document.body.style.backgroundColor = "lightgreen";
+        }
+      });
+
+      form.addEventListener("submit", function (e) {
+        if (select.value === "stealth") {
+          e.preventDefault();
+          window.location.href = "page5b.html";
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Path of Stealth</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="container">
+
+<h1>The Path of Stealth</h1>
+
+<p>
+To successfully navigate the Path of Stealth, you must choose your actions carefully.
+Select the correct sequence of actions to avoid detection and reach your objective.
+</p>
+
+<div onclick="selectAction('hide')" class="stealth-option">Hide in the shadows</div>
+<div onclick="selectAction('run')" class="stealth-option">Run quickly to the next cover</div>
+<div onclick="selectAction('distract')" class="stealth-option">Create a distraction</div>
+<div onclick="selectAction('wait')" class="stealth-option">Wait for the right moment</div>
+
+<br>
+
+<button onclick="checkSequence()">Check Sequence</button>
+<button onclick="reset()">Reset!</button>
+
+</section>
+
+<script>
+
+const correctSequence = ['hide', 'wait', 'distract'];
+
+let userSequence = [];
+
+// when user clicks an action
+function selectAction(action){
+
+userSequence.push(action);
+
+event.target.style.backgroundColor = "lightgreen";
+
+}
+
+// check if sequence is correct
+function checkSequence(){
+
+if(JSON.stringify(userSequence) === JSON.stringify(correctSequence)){
+
+alert("Success! You avoided detection!");
+window.location.href = "page6.html";
+
+}else{
+
+alert("Wrong sequence! Try again!");
+reset();
+
+}
+
+}
+
+// reset the game
+function reset(){
+
+userSequence = [];
+
+document.querySelectorAll(".stealth-option").forEach(option=>{
+option.style.backgroundColor = "";
+});
+
+}
+
+</script>
+
+</body>
+</html>

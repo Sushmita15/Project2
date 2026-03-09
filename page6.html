@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>The Final Showdown</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section class="container">
+      <h1>The Final Showdown</h1>
+
+      <p>
+        After a long journey filled with trials and challenges, you finally
+        stand before Malakar's lair. The dark sorcerer awaits, the Crystal of
+        Wisdom in his grasp. It's time to make your move.
+      </p>
+
+      <form action="page7.html">
+        <!-- Path Choice -->
+        <fieldset>
+          <legend>How will you confront Malakar?</legend>
+
+          <p>Choose wisely:</p>
+
+          <select required>
+            <option value="">--Please choose an option--</option>
+            <option>Attack with strength</option>
+            <option>Use ancient magic</option>
+            <option>Strike from the shadows</option>
+          </select>
+        </fieldset>
+
+        <br />
+
+        <!-- Character Info -->
+        <fieldset>
+          <legend>Character Information</legend>
+
+          <fieldset>
+            <legend>The Brave</legend>
+
+            <label>Your Name:</label>
+            <input type="text" />
+          </fieldset>
+
+          <br />
+
+          <!-- Weapons -->
+          <fieldset>
+            <legend>Select Your Weapon:</legend>
+
+            <label> <input type="radio" name="weapon" /> Sword </label>
+
+            <label> <input type="radio" name="weapon" /> Bow </label>
+
+            <label> <input type="radio" name="weapon" /> Staff </label>
+          </fieldset>
+
+          <br />
+
+          <!-- Armor -->
+          <fieldset>
+            <legend>Select Your Armor:</legend>
+
+            <label> <input type="checkbox" /> Plate Armor </label>
+
+            <label> <input type="checkbox" /> Leather Armor </label>
+
+            <label> <input type="checkbox" /> Cloak </label>
+          </fieldset>
+
+          <br />
+
+          <label>Leave a Message for Malakar:</label>
+          <br />
+          <textarea rows="5" cols="50"></textarea>
+        </fieldset>
+
+        <br />
+
+        <input type="submit" value="Face Malakar" />
+      </form>
+
+      <p>
+        Your choice here will determine the fate of the kingdom. Choose wisely.
+      </p>
+    </section>
+  </body>
+</html>
